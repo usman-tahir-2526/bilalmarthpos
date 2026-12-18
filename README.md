@@ -57,3 +57,20 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Auth + Roles APIs
+
+Backend APIs for the frontend developer: register, login, logout, me, roles CRUD (roles only, no permissions) and user role assignment. Ready roles: Admin (`admin`) and CRC Management (`crc-management`).
+
+Setup:
+
+```bash
+composer install
+php artisan migrate
+php artisan db:seed
+php artisan serve
+```
+
+Seeded admin (change the password after first login): `admin@example.com` / `password`
+
+Frontend developer ke liye har endpoint ki detail `docs/API.md` mein hai, aur Postman collection `docs/postman_collection.json` mein hai.
